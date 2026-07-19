@@ -73,29 +73,44 @@ args += [
     "--image-format", "avif",
     "--text-format", "html",
     # TODO? move these config items to 000-config.py
-    "--doc-title", "",
     "--doc-modified", doc_modified,
-    "--doc-isbn", "0000000000000",
-]
 
 
-todo_args = [
-    "--doc-title", "",
-    "--doc-subtitle", "",
-    "--doc-description", "",
-    "--doc-subject", "",
-    "--doc-date", "2025",
+
+
+
+    "--doc-title", "Wer zweifelt, hat schon gewonnen",
+    # "--doc-subtitle", "",
+    "--doc-description", """
+Selberdenker sind selbstbewusster.
+Wer zweifelt, befreit sein Denken von Vorgaben.
+Neue Perspektiven öffnen sich.
+In Medizin, Gesellschaft, Geschichte und Medienwelt lohnt sich ein kritischer Blick.
+Die versammelten Texte zeigen, dass eher Narrative statt Fakten unsere Wahrnehmung prägen.
+
+Univ.-Doz. (Wien) Dr.med. Gerd Reuther ist der meistgelesene Medizinaufklärer und Medizinhistoriker im deutschsprachigen Raum.
+
+Dr. phil. Renate Reuther ist Historikerin, Autorin zahlreicher Sachbücher und Artikel zur Kulturgeschichte.
+
+Nach einer vom Kopf auf die Füße gestellten Seuchengeschichte (Hauptsache Panik),
+einer Neubewertung der Unterwerfung eroberter Völker (Die Eroberung der Alten und Neuen Welt)
+und einem Essayband (Wer schweigt, hat schon verloren)
+ist dies ein weiterer gemeinsamer Beitrag zu einem vorurteilsfreien Denken.
+""",
+    # "--doc-subject", "",
+    "--doc-date", "2026",
     "--doc-edition", "1",
-    "--doc-extent", "123 pages",
-    "--doc-author", "",
-    "--doc-introducer", "",
-    "--doc-contributor", "",
-    "--doc-translator", "",
-    "--doc-publisher", "",
+    "--doc-extent", "192 pages",
+    "--doc-author", "Gerd Reuther",
+    "--doc-author", "Renate Reuther",
+    # "--doc-introducer", "",
+    # "--doc-contributor", "",
+    # "--doc-translator", "",
+    "--doc-publisher", "Engelsdorfer Verlag, Leipzig",
     "--doc-language", "de",
-    "--doc-isbn", "0000000000000",
-    "--doc-cover-image", "070-deskew/999.jpg",
-    "--canonical-url-base", "https://milahu.github.io/todo/",
+    "--doc-isbn", "9783690951173",
+    "--doc-cover-image", "060-rotate-crop/193.jpg",
+    "--canonical-url-base", "https://milahu.github.io/gerd-reuther-wer-zweifelt-hat-schon-gewonnen-2026/",
 ]
 
 
