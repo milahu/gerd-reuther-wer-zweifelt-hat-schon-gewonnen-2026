@@ -1,6 +1,6 @@
 #!/bin/sh
 
 # TODO set config values
-cover_src=070-deskew/999.jpg
+cover_src=060-rotate-crop/193.jpg
 
 magick "$cover_src" -scale 50% -quality 50% cover.avif
