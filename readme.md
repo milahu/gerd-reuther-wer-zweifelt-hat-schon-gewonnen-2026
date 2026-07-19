@@ -1,12 +1,44 @@
-# TODO_BOOK_AUTHOR_NAME_YEAR
+# Gerd Reuther, Renate Reuther - Wer zweifelt, hat schon gewonnen (2026)
 
-![TODO_BOOK_AUTHOR_NAME_YEAR](cover.avif)
+![Gerd Reuther, Renate Reuther - Wer zweifelt, hat schon gewonnen (2026)](cover.avif)
 
-TODO_BOOK_STORE_URL
+https://www.engelsdorfer-verlag.de/Belletristik/Essays-Feuilleton-Literaturkritik-Interviews/Wer-zweifelt-hat-schon-gewonnen::8486.html
+
+https://www.amazon.de/dp/3690951178
 
 <blockquote>
 
-TODO_BOOK_STORE_DESCRIPTION
+Wer zweifelt, hat schon gewonnen
+
+Gerd Reuther (Autor), Renate Reuther (Autor)
+
+Selberdenker sind selbstbewusster.
+Wer zweifelt, befreit sein Denken von Vorgaben.
+Neue Perspektiven öffnen sich.
+In Medizin, Gesellschaft, Geschichte und Medienwelt lohnt sich ein kritischer Blick.
+Die versammelten Texte zeigen, dass eher Narrative statt Fakten unsere Wahrnehmung prägen.
+
+Univ.-Doz. (Wien) Dr.med. Gerd Reuther ist der meistgelesene Medizinaufklärer und Medizinhistoriker im deutschsprachigen Raum.
+
+Dr. phil. Renate Reuther ist Historikerin, Autorin zahlreicher Sachbücher und Artikel zur Kulturgeschichte.
+
+Nach einer vom Kopf auf die Füße gestellten Seuchengeschichte (Hauptsache Panik),
+einer Neubewertung der Unterwerfung eroberter Völker (Die Eroberung der Alten und Neuen Welt)
+und einem Essayband (Wer schweigt, hat schon verloren)
+ist dies ein weiterer gemeinsamer Beitrag zu einem vorurteilsfreien Denken.
+
+- Herausgeber: Engelsdorfer Verlag
+- Erscheinungstermin: 2. März 2026
+- Auflage: Erstauflage
+- Sprache: Deutsch
+- Seitenzahl der Print-Ausgabe: 192 Seiten
+- ISBN-10: 3690951178
+- ISBN-13: 9783690951173
+- Abmessungen: 14.8 x 1.6 x 21 cm
+- Amazon Bestseller-Rang:
+  - Nr. 61.817 in Bücher
+  - Nr. 301 in Essays (Bücher)
+  - Nr. 834 in Literaturkritik
 
 </blockquote>
 
@@ -20,11 +52,11 @@ TODO_BOOK_TORRENT_MAGNET_LINK
 
 ## mirrors
 
-- https://github.com/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://gg6zxtreajiijztyy5g6bt5o6l3qu32nrg7eulyemlhxwwl6enk6ghad.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://git.dkforestseeaaq2dqz2uflmlsybvnq2irzn4ygyvu53oazyorednviid.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://it7otdanqu7ktntxzm427cba6i53w6wlanlh23v5i3siqmos47pzhvyd.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://gdatura24gtdy23lxd7ht3xzx6mi7mdlkabpvuefhrjn4t5jduviw5ad.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
+- https://github.com/milahu/gerd-reuther-wer-zweifelt-hat-schon-gewonnen-2026
+- http://gg6zxtreajiijztyy5g6bt5o6l3qu32nrg7eulyemlhxwwl6enk6ghad.onion/milahu/gerd-reuther-wer-zweifelt-hat-schon-gewonnen-2026
+- http://git.dkforestseeaaq2dqz2uflmlsybvnq2irzn4ygyvu53oazyorednviid.onion/milahu/gerd-reuther-wer-zweifelt-hat-schon-gewonnen-2026
+- http://it7otdanqu7ktntxzm427cba6i53w6wlanlh23v5i3siqmos47pzhvyd.onion/milahu/gerd-reuther-wer-zweifelt-hat-schon-gewonnen-2026
+- http://gdatura24gtdy23lxd7ht3xzx6mi7mdlkabpvuefhrjn4t5jduviw5ad.onion/milahu/gerd-reuther-wer-zweifelt-hat-schon-gewonnen-2026
 
 
 
